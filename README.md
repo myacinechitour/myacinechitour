@@ -1,4 +1,5 @@
-## Hi there 👋
+## Sociology stuff.
+More to come later 🌱
 
 <!--
 **myacinechitour/myacinechitour** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
